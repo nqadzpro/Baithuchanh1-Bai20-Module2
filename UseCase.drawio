@@ -1,0 +1,216 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="ev05pERnU9b-9OvbEMnh">
+    <mxGraphModel dx="1812" dy="535" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="keL_gyT2tS0lI402noVD-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Khach hang tiem nang&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="20" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Khach hang&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Nguoi ban hang&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="750" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem trang chu&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="110" x="100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem san pham&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="240" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Tim kiem&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="320" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem chi tiet san pham" vertex="1">
+          <mxGeometry height="60" width="170" x="320" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem khuyen mai" vertex="1">
+          <mxGeometry height="60" width="130" x="325" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem so sanh" vertex="1">
+          <mxGeometry height="60" width="130" x="335" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-24" edge="1" parent="1" source="keL_gyT2tS0lI402noVD-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="566.36" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quan ly gio hang" vertex="1">
+          <mxGeometry height="60" width="140" x="335" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Dang ky thanh vien" vertex="1">
+          <mxGeometry height="60" width="140" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Chat" vertex="1">
+          <mxGeometry height="60" width="100" x="350" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Dang nhap" vertex="1">
+          <mxGeometry height="60" width="100" x="180" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quan ly don hang" vertex="1">
+          <mxGeometry height="60" width="150" x="450" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Thanh toan" vertex="1">
+          <mxGeometry height="60" width="100" x="130" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Thu tien" vertex="1">
+          <mxGeometry height="60" width="100" x="420" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Theo doi chuyen hang" vertex="1">
+          <mxGeometry height="60" width="170" x="560" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Mua hang" vertex="1">
+          <mxGeometry height="80" width="120" x="570" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="340" y="100" as="sourcePoint" />
+            <mxPoint x="510" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="340" y="120" as="sourcePoint" />
+            <mxPoint x="510" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-30" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem theo chung loai" vertex="1">
+          <mxGeometry height="60" width="160" x="510" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-31" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem theo nha san xuat" vertex="1">
+          <mxGeometry height="60" width="160" x="510" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="384" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="410" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="780" as="sourcePoint" />
+            <mxPoint x="610" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="590" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-39" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.6;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="keL_gyT2tS0lI402noVD-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="500" y="780" as="sourcePoint" />
+            <mxPoint x="550" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="495" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-41" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="60" y="420" as="sourcePoint" />
+            <mxPoint x="20" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-43" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="keL_gyT2tS0lI402noVD-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="40" y="175" as="sourcePoint" />
+            <mxPoint x="90" y="125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-45" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.633;entryDx=0;entryDy=0;entryPerimeter=0;" target="keL_gyT2tS0lI402noVD-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="190" as="sourcePoint" />
+            <mxPoint x="126" y="118" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-46" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="keL_gyT2tS0lI402noVD-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="60" y="220" as="sourcePoint" />
+            <mxPoint x="136" y="148" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-47" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="100" y="262" as="sourcePoint" />
+            <mxPoint x="320" y="262" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-48" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.038;entryY=0.333;entryDx=0;entryDy=0;entryPerimeter=0;" target="keL_gyT2tS0lI402noVD-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="320" />
+            </Array>
+            <mxPoint x="84" y="272" as="sourcePoint" />
+            <mxPoint x="160" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-49" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" target="keL_gyT2tS0lI402noVD-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="272" as="sourcePoint" />
+            <mxPoint x="146" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-52" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="keL_gyT2tS0lI402noVD-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="270" as="sourcePoint" />
+            <mxPoint x="100" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-53" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" target="keL_gyT2tS0lI402noVD-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="32" y="272" as="sourcePoint" />
+            <mxPoint x="108" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-55" edge="1" parent="1" source="keL_gyT2tS0lI402noVD-18" style="endArrow=none;html=1;rounded=0;exitX=0.968;exitY=0.633;exitDx=0;exitDy=0;exitPerimeter=0;" target="keL_gyT2tS0lI402noVD-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="660" />
+            </Array>
+            <mxPoint x="720" y="722" as="sourcePoint" />
+            <mxPoint x="796" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-56" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" target="keL_gyT2tS0lI402noVD-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="450" y="612" as="sourcePoint" />
+            <mxPoint x="730" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-57" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="keL_gyT2tS0lI402noVD-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="45" y="680" as="sourcePoint" />
+            <mxPoint x="95" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-59" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" target="keL_gyT2tS0lI402noVD-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="720" as="sourcePoint" />
+            <mxPoint x="166" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quan ly don hang ca nhan" vertex="1">
+          <mxGeometry height="60" width="170" x="130" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-60" edge="1" parent="1" source="keL_gyT2tS0lI402noVD-20" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=0.952;exitY=0.22;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="610" y="726" as="sourcePoint" />
+            <mxPoint x="750" y="654" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-61" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.684;entryY=0.033;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="keL_gyT2tS0lI402noVD-21" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="800" as="sourcePoint" />
+            <mxPoint x="270" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keL_gyT2tS0lI402noVD-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="220" y="820" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
